@@ -1,0 +1,136 @@
+/* Fondo elegante con galaxia */
+.fondo {
+  background: linear-gradient(135deg, rgba(0, 0, 0, 0.85), rgba(30, 30, 30, 0.85)),
+              url("https://images.unsplash.com/photo-1446776811953-b23d57bd21aa") 
+              no-repeat center center fixed;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Contenedor principal */
+.wrapper {
+  text-align: center;
+  color: #fff;
+}
+
+/* Título con efecto neón */
+.titulo {
+  margin-bottom: 20px;
+  font-size: 2rem;
+  font-weight: bold;
+  text-shadow: 0 0 10px #0ff, 0 0 20px #0ff;
+}
+
+/* Caja calculadora estilo glassmorphism */
+.calculator {
+  border-radius: 12px;
+  width: 320px;
+  padding: 15px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
+  margin: 0 auto;
+  transition: transform 0.3s ease;
+}
+
+.calculator:hover {
+  transform: translateY(-5px);
+}
+
+/* Pantalla */
+.output {
+  border-radius: 8px;
+  height: 70px;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 0 15px;
+  background: rgba(0, 0, 0, 0.8);
+  color: #39ff14;
+  font-size: 30px;
+  font-family: "Courier New", monospace;
+  box-shadow: inset 0 0 10px rgba(0, 255, 0, 0.6);
+}
+
+.result {
+  font-size: 30px;
+}
+
+/* Botonera */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-gap: 12px;
+}
+
+/* Botones generales */
+button {
+  border: none;
+  border-radius: 10px;
+  padding: 18px;
+  background: rgba(255, 255, 255, 0.1);
+  cursor: pointer;
+  font-size: 20px;
+  color: #fff;
+  font-weight: bold;
+  transition: all 0.2s ease-in-out;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+button:hover {
+  background: rgba(255, 255, 255, 0.25);
+  transform: scale(1.05);
+}
+
+button:active {
+  transform: scale(0.95);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.8);
+}
+
+/* Colores especiales */
+.bg-green {
+  background: rgba(0, 200, 83, 0.85);
+  color: white;
+}
+
+.bg-green:hover {
+  background: rgba(0, 255, 100, 0.95);
+}
+
+.bg-red {
+  background: rgba(244, 67, 54, 0.85);
+  color: white;
+}
+
+.bg-red:hover {
+  background: rgba(255, 99, 71, 0.95);
+}
+
+/* Animación palpitante */
+.pulse-infinite {
+  display: inline-block;
+  animation: pulse 1s ease infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); color: #39ff14; }
+  50% { transform: scale(1.2); color: #76ff03; }
+  100% { transform: scale(1); color: #39ff14; }
+}
+
+/* Botón volver ocupa toda la fila */
+.volver-btn {
+  grid-column: span 4;
+  font-size: 18px;
+  padding: 15px;
+  background: rgba(255, 87, 34, 0.85);
+}
+
+.volver-btn:hover {
+  background: rgba(255, 138, 101, 0.95);
+}
